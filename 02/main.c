@@ -9,6 +9,13 @@
 
 int main(int argc, const char * argv[]) {
     // insert code here...
-    printf("Hello, World!\n");
+    printf("Hello, Sookmyung Electronics!\n");
+    int a, b;
+    
+    a = 10;
+    b = 20;
+    
+    printf("%d + %d = %d\n", a, b, a+b);
+    
     return 0;
 }
